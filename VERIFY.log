@@ -1,0 +1,219 @@
+Build
+✔ [7412/7506] Built SharpPSD.Model (3.3s)
+✔ [7414/7506] Built SharpPSD.CostRank (3.5s)
+✔ [7416/7506] Built SharpPSD.Tangent (3.5s)
+✔ [7418/7506] Built SharpPSD.Curvature (3.6s)
+✔ [7420/7506] Built SharpPSD.FrameValues (3.5s)
+✔ [7422/7506] Built SharpPSD.Certificate (3.0s)
+✔ [7424/7506] Built SharpPSD.GeneralRound (4.1s)
+✔ [7426/7506] Built SharpPSD.Geodesic (3.7s)
+✔ [7428/7506] Built SharpPSD.RankGap (3.9s)
+✔ [7430/7506] Built SharpPSD.MatrixBound (4.0s)
+✔ [7432/7506] Built SharpPSD.MomentFrame (4.0s)
+✔ [7434/7506] Built SharpPSD.Auto (3.0s)
+✔ [7436/7506] Built SharpPSD.CircleRounding (4.1s)
+✔ [7438/7506] Built SharpPSD.RankIncidence (3.7s)
+✔ [7440/7506] Built SharpPSD.FourthOperator (4.1s)
+✔ [7442/7506] Built SharpPSD.Sharpness (4.2s)
+✔ [7444/7506] Built SharpPSD.Noise (4.3s)
+✔ [7446/7506] Built SharpPSD.RankFourth (3.6s)
+✔ [7448/7506] Built SharpPSD.Weighted (3.8s)
+✔ [7450/7506] Built SharpPSD.Spectrum (3.8s)
+✔ [7452/7506] Built SharpPSD.Quartic (4.3s)
+✔ [7454/7506] Built SharpPSD.PolygonMoments (8.0s)
+✔ [7456/7506] Built SharpPSD.WeightedKernel (3.8s)
+✔ [7458/7506] Built SharpPSD.RankClassification (3.9s)
+✔ [7460/7506] Built SharpPSD.WeightedDecomposition (3.9s)
+✔ [7462/7506] Built SharpPSD.Orbit (3.9s)
+✔ [7464/7506] Built SharpPSD.Dimensions (4.7s)
+✔ [7466/7506] Built SharpPSD.Nonattainment (3.2s)
+✔ [7468/7506] Built SharpPSD.LocalMaximum (3.3s)
+✔ [7470/7506] Built SharpPSD.Symmetric (3.1s)
+✔ [7472/7506] Built SharpPSD.PolygonCuts (3.7s)
+✔ [7474/7506] Built SharpPSD.Ratios (3.8s)
+✔ [7476/7506] Built SharpPSD.WeightedStrict (3.9s)
+✔ [7478/7506] Built SharpPSD.WeightedSpan (3.5s)
+✔ [7480/7506] Built SharpPSD.Saddle (3.7s)
+✔ [7482/7506] Built SharpPSD.WeightedSimplex (3.6s)
+✔ [7484/7506] Built SharpPSD.GeneralRoundSharp (6.2s)
+✔ [7486/7506] Built SharpPSD.LocalInfima (3.3s)
+✔ [7488/7506] Built SharpPSD.WeightedSpanEq (3.8s)
+✔ [7490/7506] Built SharpPSD.RankSimplex (3.9s)
+✔ [7492/7506] Built SharpPSD.Transfer (4.2s)
+✔ [7494/7506] Built SharpPSD.GeneralRoundInfima (3.0s)
+✔ [7496/7506] Built SharpPSD.PhiKernel (2.8s)
+✔ [7498/7506] Built SharpPSD.FullSpectrum (3.1s)
+✔ [7500/7506] Built SharpPSD.Appendix (2.6s)
+✔ [7502/7506] Built SharpPSD.Consequences (3.0s)
+✔ [7504/7506] Built SharpPSD (2.7s)
+Build completed successfully (7506 jobs).
+Transitive axiom audit
+Audited 1474 SharpPSD declarations, including 1277 theorems.
+'SharpPSD.opt_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.sdp_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.opt_le_sdp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.sphereCurve_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.geodesic_objective_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessianAction_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.local_maximum_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.centerRows_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.normalizedGram_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.projector_trace_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.certificate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.matrix_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.upper_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.noisy_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.certificate_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.strict_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.lower_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.symmetric_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.symmetric_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.scalar_shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_dual_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_positive_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_binary_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_binary_gap_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.automatic_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.cost_rank_curvature_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.width_two_nonstationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedProjector_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedMean_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_dual_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_dual_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weightedCost_optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_hessian_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.critical_cost_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.quadraticSpan_iff_projectorSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplexFrame_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplexFrame_antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplex_projectorSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.antipodal_span_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.frame_strict_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.frame_nonglobal_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplexFrame_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.frame_curvature_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessian_eigenvalue_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.span_dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.critical_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.frame_lower_sdp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.range_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.frame_strict_requires_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.no_larger_multiplicative_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.no_smaller_additive_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.local_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.strict_rank_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.small_strict_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplex_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.equality_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.weighted_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.allOnes_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.exists_circle_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.circle_rounding_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.width_two_scan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.polygon_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.polygon_cut_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.polygon_cut_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.polygon_cut_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.polygon_ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.width_two_scan_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.scan_eq_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.boundary_in_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.circle_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.mu_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.width_two_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.angular_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.angular_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.angular_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.best_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.general_rounding_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.uniform_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.best_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.strict_rounding_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.curvature_rounding_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.Spherical.general_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.transfer_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.phi_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.phi_orthogonal_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.complement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessian_constant_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessian_rotation_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessian_zero_moment_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.incidence_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.edgeOuter_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplex_fourth_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplex_fourth_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.explicit_moment_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.fourth_quadratic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.fourth_quadratic_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.fourth_projectorSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.spherical_fourth_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.hessian_polynomial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.simplex_hessian_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.fourth_hessian_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.rayleigh_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.least_eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpPSD.range_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay
+OK SharpPSD.Model (43 declarations)
+OK SharpPSD.Curvature (37 declarations)
+OK SharpPSD.CostRank (24 declarations)
+OK SharpPSD.Tangent (31 declarations)
+OK SharpPSD.Certificate (22 declarations)
+OK SharpPSD.FrameValues (55 declarations)
+OK SharpPSD.MomentFrame (56 declarations)
+OK SharpPSD.Noise (23 declarations)
+OK SharpPSD.Geodesic (26 declarations)
+OK SharpPSD.Quartic (15 declarations)
+OK SharpPSD.RankGap (15 declarations)
+OK SharpPSD.Sharpness (37 declarations)
+OK SharpPSD.Weighted (53 declarations)
+OK SharpPSD.RankClassification (74 declarations)
+OK SharpPSD.Nonattainment (18 declarations)
+OK SharpPSD.Symmetric (6 declarations)
+OK SharpPSD.WeightedDecomposition (31 declarations)
+OK SharpPSD.Spectrum (45 declarations)
+OK SharpPSD.Orbit (11 declarations)
+OK SharpPSD.LocalMaximum (24 declarations)
+OK SharpPSD.WeightedStrict (11 declarations)
+OK SharpPSD.Dimensions (77 declarations)
+OK SharpPSD.Saddle (17 declarations)
+OK SharpPSD.FourthOperator (1 declarations)
+OK SharpPSD.Transfer (43 declarations)
+OK SharpPSD.WeightedSpan (10 declarations)
+OK SharpPSD.WeightedSimplex (64 declarations)
+OK SharpPSD.WeightedSpanEq (28 declarations)
+OK SharpPSD.RankIncidence (20 declarations)
+OK SharpPSD.RankSimplex (54 declarations)
+OK SharpPSD.RankFourth (50 declarations)
+OK SharpPSD.FullSpectrum (6 declarations)
+OK SharpPSD.PhiKernel (2 declarations)
+OK SharpPSD.Appendix (5 declarations)
+OK SharpPSD.Auto (22 declarations)
+OK SharpPSD.CircleRounding (57 declarations)
+OK SharpPSD.MatrixBound (16 declarations)
+OK SharpPSD.Consequences (3 declarations)
+OK SharpPSD.GeneralRound (90 declarations)
+OK SharpPSD.Ratios (4 declarations)
+OK SharpPSD.GeneralRoundSharp (83 declarations)
+OK SharpPSD.PolygonMoments (27 declarations)
+OK SharpPSD.PolygonCuts (68 declarations)
+OK SharpPSD.GeneralRoundInfima (57 declarations)
+OK SharpPSD.LocalInfima (13 declarations)
+OK SharpPSD.WeightedKernel (9 declarations)
+OK SharpPSD (0 declarations)
+Kernel replay passed for 47 modules including the root, 1483 declaration entries, 1474 distinct names.
