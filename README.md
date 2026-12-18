@@ -1,4 +1,4 @@
-# Sharp PSD Landscape V4 · Lean 4 Formal Verification
+# Sharp PSD Landscape · Lean 4 Formal Verification
 
 [Original manuscript](paper/sharp_psd_landscape_v4.tex) · [Item-by-item correspondence table](VERIFICATION.md) · [Lean entry point](SharpPSD.lean) · [Full verification log](VERIFY.log) · [File checksums](SHA256SUMS)
 
