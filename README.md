@@ -58,11 +58,4 @@ import SharpPSD
 - `ConcaveAt` requires an upper bound on the full Hessian quadratic form for every tangent vector. Equality at the largest eigenvalue is represented jointly by a bound over the entire tangent space and a nonzero eigenvector attaining equality. `StrictLocalMaxModulo` excludes points with equal value outside the right orthogonal orbit in a relative neighborhood of the feasible set.
 - For `Spherical.general_infimum` and `width_two_infimum`, the parameter `useSDP = true` uses SDP as the denominator, while `false` uses the binary optimum OPT as the denominator. `valid` requires all projections to be nonzero. Width-two boundary cuts are treated as one-sided limits.
 
-## Differences in proof strategy from the original manuscript
 
-- For Theorem 2.3, a finite spherical fourth-moment design is used over all coordinates of the perturbation matrix; positive and negative step lengths are merged and radicals are rationalized, directly proving strict positivity of the fourth-order gain.
-- For Corollary 2.4, a column of zeros is appended to the optimal Gram factor, and tangential tests construct a diagonal dual solution attaining the optimum. The rank argument uses the image space and complement of a linear map, retaining the zero-row case.
-- The spherical integral in Proposition 5.2 is obtained by radial integration. Compactness is handled by constructing, via finite covers and orthogonal transformations, frames satisfying the fourth-moment conditions, yielding finite instances to arbitrary accuracy.
-- Appendix A uses a characteristic-polynomial identity for rectangular products to connect the transfer operator to the Hessian on the entire tangent space; it remains valid even when eigenvalues coincide.
-
-The formalization targets the mathematical results stated in the paper. The correspondence between the original text and the Lean propositions is documented in the item-by-item correspondence table; literature attribution, related-work reviews, and algorithmic background are not machine-certified.
